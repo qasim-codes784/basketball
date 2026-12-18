@@ -1,0 +1,54 @@
+body{background:radial-gradient(ellipse at 20% 0,#102025 0,transparent 52%),#0b0e12}
+nav{max-width:1120px;height:68px}
+.tabs{display:flex;gap:12px;height:100%;margin-inline:auto}
+.tabs button{border:0;background:none;color:#a7b0ba;border-radius:0;padding:0 12px;font-size:14px;border-bottom:2px solid transparent}
+.tabs .on{border-bottom-color:var(--green);color:var(--green)}
+#studyView{max-width:1040px}
+.feature{display:grid;grid-template-columns:clamp(318px,calc(56.25svh - 108px),420px) minmax(0,540px);align-items:center;justify-content:center;gap:clamp(24px,5.1vw,76px);margin:clamp(18px,3.5vh,40px) auto 22px}
+.frame{position:relative}
+#picture{cursor:pointer;aspect-ratio:9/16}
+.film{margin:0;box-shadow:0 16px 60px #0004;background:#12171b}
+.deck{padding:10px 15px 15px}
+#pos{width:100%;margin:0 0 8px;cursor:pointer}
+.deck button,.deck select{padding:6px 9px;min-width:32px;font-size:13px;height:34px}
+#prevFrame,#nextFrame{font:24px/13px Arial;padding:0}
+.deck .row{gap:6px}
+.deck .time{font-size:12px;text-align:center;white-space:nowrap}
+.stamp{display:flex;align-items:center;gap:7px;border:1px solid #ffffff26;background:#081619cc;position:absolute;right:14px;bottom:13px;font:600 11px Arial;letter-spacing:1.1px;text-transform:uppercase;padding:8px 10px;border-radius:6px;pointer-events:none}
+.stamp i{width:6px;height:6px;background:var(--green);border-radius:50%}
+.info h1{letter-spacing:-.055em;font-size:clamp(30px,3.6vw,49px);margin:12px 0}
+em{font-style:normal;color:var(--green)}
+.chips{gap:18px;margin:10px 0 18px}
+.chips label{font-size:13px;display:flex;align-items:center;gap:6px;white-space:nowrap;color:#d4dee5}
+.chips input{margin:0;accent-color:var(--green)}
+#seePlayer{accent-color:#67e3ff}
+#seeHoop{accent-color:white}
+.subtle{background:none;border:0;padding:6px 0;margin-left:auto;color:#c5cfd9}
+.subtle:hover{color:var(--green)}
+.readout{padding:20px 22px;background:linear-gradient(130deg,#192126,#13171d);margin:0 0 22px}
+.big{font-weight:700;font-size:36px;letter-spacing:-2px;margin:4px 0 0}
+.big span{font-size:21px;color:var(--green)}
+.big b{display:inline-block;margin-left:9px;color:#c5d2db;font-size:13px;letter-spacing:0;font-weight:500}
+#loopShot{border-radius:24px}
+#plot{cursor:crosshair;margin-top:6px}
+.caption{font-size:12px;color:#b7c3cb}
+.readout p{padding-top:11px;border-top:1px solid #2e363e;line-height:1.45}
+.moments{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin:12px 0 22px}
+.moments button{padding:0;text-align:left;overflow:hidden;border-radius:10px;background:#171d23}
+.moments img{display:block;width:100%;aspect-ratio:2.2;object-fit:cover}
+.moments span{display:flex;padding:10px 11px;justify-content:space-between;align-items:center}
+.moments b{font:12px monospace;color:#bcc7ce}
+.actions{display:grid;grid-template-columns:1fr 1fr}
+.actions>*{padding:13px 6px;border-radius:9px;text-align:center;font:600 14px 'Segoe UI',Arial;text-decoration:none}
+.actions a:hover{filter:brightness(1.08)}
+#feedback{margin-top:9px;text-align:center;font-size:12px}
+.studyNote{max-width:920px;padding:0 0 30px;margin:auto}
+.studyNote p{font-size:12px;text-align:center;margin:3px 0}
+.studyNote a{color:#b9d5e2}
+#captionText{width:100%;background:#1a232a;color:white;padding:12px;margin-top:12px}
+#view{margin:auto;max-height:72vh;width:auto;max-width:100%}
+@media(max-width:960px){.feature{gap:24px;grid-template-columns:314px 1fr}.info h1{font-size:3.7vw}.chips{gap:12px}.moments span{font-size:12px;padding:9px 6px}.moments b{font-size:11px}.readout{padding:16px}.big{font-size:28px}}
+@media(max-width:760px){nav{flex-wrap:wrap;height:auto;gap:8px;padding-top:10px}.tabs{order:5;width:100%;height:40px;justify-content:center}#openFile{margin-left:auto}.feature{display:flex;flex-direction:column;gap:18px}.info{width:100%;max-width:520px}.film{width:min(100%,max(292px,36svh))}.info h1{font-size:clamp(26px,8vw,42px)}.chips{gap:10px;flex-wrap:wrap}.chips label,.chips button{font-size:12px}.moments{gap:6px}.moments span{display:grid;gap:3px}.actions>*{font-size:12px}.readout{padding:14px}.big b{display:block;margin:2px 0}.kicker small,.momentsTitle small{font-size:10px}.deck{padding:8px}.deck .time{font-size:11px}.readout p{font-size:12px}}
+#run{font-size:0;display:grid;place-items:center}
+#run::before{content:"";display:block;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:2px}
+#run.playing::before{border:0;border-inline:4px solid currentColor;width:4px;height:13px;margin:0}
